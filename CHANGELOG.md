@@ -38,6 +38,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Show the export progress. The loading screen names the component that is being exported and counts the steps on a
   progress bar, and the export gives the window a turn between components so it stays responsive.
+- Set a minimum contrast between color groups. A group's panel lists the background and the other groups, with a field
+  for the WCAG contrast ratio the group should keep to each of them, above 1 and up to 21. The export writes the ratios
+  as `minContrast` into the definition, the import reads them back. Rendering a definition that uses it needs DiceBear
+  11.1.
 
 ### Removed
 
